@@ -13,3 +13,4 @@
 | 009 | Dev workflow | Accepted |
 | 010 | Libraries and test tools | Accepted |
 | 011 | pnpm as package manager | Accepted |
+| 012 | HTTPS for n8n with DuckDNS + Caddy | Accepted |
