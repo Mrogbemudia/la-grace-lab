@@ -1,0 +1,14 @@
+{
+  "_note": "PLACEHOLDER NAMES AND PRICES. Replace with the lab's real price list before launch. The seed never overwrites a test that already exists.",
+  "tests": [
+    { "name": "General sample collection (placeholder)", "priceNaira": 1000, "isGeneralCollection": true, "sortOrder": 0 },
+    { "name": "Full Blood Count / Haematology (placeholder)", "priceNaira": 1000, "sortOrder": 10 },
+    { "name": "Malaria Parasite (placeholder)", "priceNaira": 1000, "sortOrder": 20 },
+    { "name": "Widal Test (placeholder)", "priceNaira": 1000, "sortOrder": 30 },
+    { "name": "Full Lipid Studies (placeholder)", "priceNaira": 1000, "sortOrder": 40 },
+    { "name": "Full Electrolyte (placeholder)", "priceNaira": 1000, "sortOrder": 50 },
+    { "name": "Full Liver Function (placeholder)", "priceNaira": 1000, "sortOrder": 60 },
+    { "name": "Blood Group and Genotype (placeholder)", "priceNaira": 1000, "sortOrder": 70 },
+    { "name": "HIV Screening (placeholder)", "priceNaira": 1000, "sortOrder": 80 }
+  ]
+}

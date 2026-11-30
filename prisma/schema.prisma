@@ -3,9 +3,7 @@ generator client {
 }
 
 datasource db {
-  provider  = "postgresql"
-  url       = env("DATABASE_URL")
-  directUrl = env("DIRECT_URL")
+  provider = "postgresql"
 }
 
 enum Role {
@@ -40,4 +38,41 @@ model Session {
   createdAt DateTime @default(now())
 
   @@index([userId])
+}
+
+model Test {
+  id                  String   @id @default(cuid())
+  name                String   @unique
+  priceNaira          Int
+  isGeneralCollection Boolean  @default(false)
+  sortOrder           Int      @default(0)
+  active              Boolean  @default(true)
+  createdAt           DateTime @default(now())
+}
+
+enum EventType {
+  ERROR
+  DELIVERY_FAILURE
+  WEBHOOK
+  INFO
+}
+
+model Admin {
+  id         String   @id @default(cuid())
+  telegramId String   @unique
+  name       String?
+  phone      String?
+  addedBy    String?
+  createdAt  DateTime @default(now())
+}
+
+model SystemEvent {
+  id        String    @id @default(cuid())
+  type      EventType
+  source    String
+  detail    String
+  createdAt DateTime  @default(now())
+
+  @@index([createdAt])
+  @@index([type])
 }

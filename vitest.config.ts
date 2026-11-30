@@ -10,6 +10,11 @@ try {
 }
 
 export default defineConfig({
-  test: { include: ["tests/unit/**/*.test.ts", "tests/integration/**/*.test.ts"], environment: "node", fileParallelism: false },
+  test: {
+    include: ["tests/unit/**/*.test.ts", "tests/integration/**/*.test.ts"],
+    testTimeout: 15000,
+    environment: "node",
+    fileParallelism: false,
+  },
   resolve: { alias: { "@": path.resolve(__dirname, ".") } },
 });

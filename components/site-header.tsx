@@ -16,6 +16,9 @@ export async function SiteHeader() {
           </span>
         </Link>
         <nav className="flex items-center gap-2 text-sm">
+          <Link href="/catalog" className="font-medium text-primary">
+            Tests
+          </Link>
           {user ? (
             <>
               <Link href="/account" className="font-medium text-primary">
